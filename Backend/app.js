@@ -24,7 +24,7 @@ const USER_NAME = process.env.USER_NAME;
 const PASSWORD = process.env.PASSWORD;
 const DATABASE_NAME = process.env.DATABASE_NAME;
 
-const DATABASE_URI = `mongodb+srv://${USER_NAME}:${PASSWORD}@merncluster.zan8h.mongodb.net/${DATABASE_NAME}?retryWrites=true&w=majority&appName=mernCluster`;
+const DATABASE_URI = `mongodb+srv://nikita:nikita@merncluster.hnn5g.mongodb.net/`;
 
 mongoose
   .connect(DATABASE_URI)

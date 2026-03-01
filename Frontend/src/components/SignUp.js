@@ -32,7 +32,7 @@ const SignUp = ({ setLoginStatus }) => {
     }
 
     try {
-      const response = await fetch("https://collaborative-project-managemnet-tool.onrender.com/auth/signup", {
+      const response = await fetch("http://localhost:7000/auth/signup", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

@@ -6,7 +6,7 @@ const ToDo = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const url = "https://collaborative-project-managemnet-tool.onrender.com/tasks";
+  const url = "http://localhost:7000/tasks";
 
   useEffect(() => {
     const fetchTasks = async () => {

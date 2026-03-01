@@ -22,7 +22,7 @@ const CreateProject = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await fetch("https://collaborative-project-managemnet-tool.onrender.com/tasks", {
+      const response = await fetch("http://localhost:7000/tasks", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

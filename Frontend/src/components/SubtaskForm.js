@@ -9,7 +9,7 @@ const AddSubtask = () => {
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
 
-  const baseUrl = "https://collaborative-project-managemnet-tool.onrender.com/subtasks";
+  const baseUrl = "http://localhost:7000/subtasks";
 
   useEffect(() => {
     const fetchSubtasks = async () => {
