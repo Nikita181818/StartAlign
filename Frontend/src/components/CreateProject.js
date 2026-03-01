@@ -22,7 +22,7 @@ const CreateProject = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await fetch("http://localhost:7000/tasks", {
+      const response = await fetch("https://startalign-cu6l.onrender.com/tasks", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

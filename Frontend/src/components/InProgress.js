@@ -6,7 +6,7 @@ const InProgress = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const url = "http://localhost:7000/tasks";
+  const url = "https://startalign-cu6l.onrender.com/tasks";
 
   useEffect(() => {
     const fetchTasks = async () => {
